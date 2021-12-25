@@ -1,19 +1,19 @@
 <h1>Comparisons</h1>
-<h3></h3>
+<h3>100 Vertices</h3>
 <table>
   <tr>
     <th>Implementation</th>
     <th>Load & Save</th>
-    <th>Shortest_Path</th>
+    <th>Shortest_Path(98,15)</th>
     <th>Center</th>
-    <th>TSP</th>
+    <th>TSP(20,50,96,30,2)</th>
   </tr>
   <tr>
     <th>java</th>
-    <th></th>
-    <th> </th>
-    <th> </th>
-    <th> </th>
+    <th>0.099 sec</th>
+    <th>0.018 sec</th>
+    <th>0.806 sec</th>
+    <th>0.008 sec</th>
   </tr>
   <tr>
     <th>python</th>
@@ -24,21 +24,21 @@
   </tr>
 </table>
 
-<h3></h3>
+<h3>250 Vertices</h3>
 <table>
   <tr>
     <th>Implementation</th>
     <th>Load & Save</th>
-    <th>Shortest_Path</th>
+    <th>Shortest_Path(13,223)</th>
     <th>Center</th>
-    <th>TSP</th>
+    <th>TSP(20,240,17,30,159)</th>
   </tr>
   <tr>
     <th>java</th>
-    <th></th>
-    <th> </th>
-    <th> </th>
-    <th> </th>
+    <th>0.133 sec</th>
+    <th>0.022 sec</th>
+    <th>12.138 sec</th>
+    <th>0.019 sec</th>
   </tr>
   <tr>
     <th>python</th>
@@ -74,19 +74,44 @@
   </tr>
 </table>
 
-<h3></h3>
+<h3>750 Vertices</h3>
 <table>
   <tr>
     <th>Implementation</th>
     <th>Load & Save</th>
-    <th>Shortest_Path</th>
+    <th>Shortest_Path(3,666)</th>
     <th>Center</th>
-    <th>TSP</th>
+    <th>TSP(20,50,100,30,200,0,400)</th>
+  </tr>
+  <tr>
+    <th>java</th>
+    <th>0.191 sec</th>
+    <th>0.045 sec</th>
+    <th>6 min 21 sec </th>
+    <th>0.17 sec</th>
+  </tr>
+  <tr>
+    <th>python</th>
+    <th></th>
+    <th> </th>
+    <th> </th>
+    <th></th>
+  </tr>
+</table>
+
+<h3>1000 Vertices</h3>
+<table>
+  <tr>
+    <th>Implementation</th>
+    <th>Load & Save</th>
+    <th>Shortest_Path(54,978)</th>
+    <th>Center</th>
+    <th>TSP(22,759,333,960)</th>
   </tr>
   <tr>
     <th>java</th>
     <th></th>
-    <th> </th>
+    <th>0.046 sec</th>
     <th> </th>
     <th> </th>
   </tr>
