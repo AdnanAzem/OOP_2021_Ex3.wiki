@@ -1,4 +1,22 @@
-<h1>Comparisons</h1>
+
+<h2>The main goal of this project:</h2>
+<ul>
+  <li>To implements directed weighted graph in python.</li>
+  <li>Comparison of runtime of 4 different algorithms on a directed weighted graph between 2 implementations: our implementation in java (Ex2 
+  project), our implementation in python (this project).<br>
+  The three algorithms are:
+  <ul style="list-style-type:circle;">
+    <li>Load & Save</li>
+    <li>Shortest_Path</li>
+    <li>Center</li>
+    <li>TSP</li>
+  </ul>
+  </li>
+</ul>
+
+<hr>
+
+<h2>Comparisons</h2>
 <h3>100 Vertices</h3>
 <table>
   <tr>
