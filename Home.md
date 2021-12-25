@@ -110,10 +110,10 @@
   </tr>
   <tr>
     <th>java</th>
-    <th></th>
+    <th>0.2 sec</th>
     <th>0.046 sec</th>
-    <th> </th>
-    <th> </th>
+    <th>14 min 54 sec</th>
+    <th>0.040 sec</th>
   </tr>
   <tr>
     <th>python</th>
