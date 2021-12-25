@@ -4,7 +4,7 @@
   <li>To implements directed weighted graph in python.</li>
   <li>Comparison of runtime of 4 different algorithms on a directed weighted graph between 2 implementations: our implementation in java (Ex2 
   project), our implementation in python (this project).<br>
-  The three algorithms are:
+  The four algorithms are:
   <ul style="list-style-type:circle;">
     <li>Load & Save</li>
     <li>Shortest_Path</li>
