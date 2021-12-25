@@ -35,10 +35,10 @@
   </tr>
   <tr>
     <th>python</th>
-    <th></th>
-    <th> </th>
-    <th> </th>
-    <th></th>
+    <th>0.036 sec</th>
+    <th>0.002 sec</th>
+    <th>0.163 sec</th>
+    <th>0.010 sec</th>
   </tr>
 </table>
 
@@ -60,10 +60,10 @@
   </tr>
   <tr>
     <th>python</th>
-    <th></th>
-    <th> </th>
-    <th> </th>
-    <th></th>
+    <th>0.088 sec</th>
+    <th>0.003 sec</th>
+    <th>0.879 sec </th>
+    <th>0.018 sec</th>
   </tr>
 </table>
 
@@ -85,10 +85,10 @@
   </tr>
   <tr>
     <th>python</th>
-    <th></th>
-    <th> </th>
-    <th> </th>
-    <th></th>
+    <th>0.179 sec</th>
+    <th>0.009 sec</th>
+    <th>3.494 sec </th>
+    <th>0.073 sec</th>
   </tr>
 </table>
 
@@ -110,10 +110,10 @@
   </tr>
   <tr>
     <th>python</th>
-    <th></th>
-    <th> </th>
-    <th> </th>
-    <th></th>
+    <th>0.27 sec</th>
+    <th>0.005 sec</th>
+    <th>7.697 sec</th>
+    <th>0.109 sec</th>
   </tr>
 </table>
 
@@ -135,10 +135,10 @@
   </tr>
   <tr>
     <th>python</th>
-    <th></th>
-    <th> </th>
-    <th> </th>
-    <th></th>
+    <th>0.361 sec</th>
+    <th>0.004 sec</th>
+    <th>13.966 sec</th>
+    <th>0.062 sec</th>
   </tr>
 </table>
 
