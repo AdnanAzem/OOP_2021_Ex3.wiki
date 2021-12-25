@@ -1,3 +1,16 @@
+<ul>
+  <li>Comparison of runtime of 4 different algorithms on a directed weighted graph between 2 implementations: our implementation in java (Ex2 
+  project), our implementation in python (this project).<br>
+  The four algorithms are:
+  <ul style="list-style-type:circle;">
+    <li>Load & Save</li>
+    <li>Shortest_Path</li>
+    <li>Center</li>
+    <li>TSP</li>
+  </ul>
+  </li>
+</ul>
+
 <h3>100 Vertices</h3>
 <table>
   <tr>
@@ -123,11 +136,14 @@
   </tr>
 </table>
 
-<h3>Load & Save</h3>
+<h3>Load & Save:</h3>
+<img src="https://github.com/AdnanAzem/OOP_2021_Ex3/blob/main/Pictures/Load%20%26%20Save.png" alt="Load & Save<t" width="900" height="600">
 
+<h3>Shortest_path:</h3>
+<img src="https://github.com/AdnanAzem/OOP_2021_Ex3/blob/main/Pictures/Shortest_path.png" alt="Shortest_path<t" width="900" height="600">
 
-<h3>Shortest_path</h3>
+<h3>Center:</h3>
+<img src="https://github.com/AdnanAzem/OOP_2021_Ex3/blob/main/Pictures/Center.png" alt="Center<t" width="900" height="600">
 
-<h3>Center</h3>
-
-<h3>TSP</h3>
+<h3>TSP:</h3>
+<img src="https://github.com/AdnanAzem/OOP_2021_Ex3/blob/main/Pictures/TSP.png" alt="TSP<t" width="900" height="600">
